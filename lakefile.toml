@@ -1,0 +1,14 @@
+[package]
+name = "doubao-nobel-kreps-sequential-equilibrium-reputation-econ-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+leanOptions = []
+moreLeanArgs = []
+moreLinkArgs = []
+
+[[lean_lib]]
+name = "NobelDaily"
+
+[[lean_exe]]
+name = "Topic"
+root = "Topic"
